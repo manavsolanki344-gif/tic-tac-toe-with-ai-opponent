@@ -13,7 +13,7 @@ Built with React 19, TypeScript, Vite 7 and Tailwind CSS 4.
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 <!-- Replace with your actual username/repo after publishing -->
-**[Play it live](https://YOUR-USERNAME.github.io/tic-tac-toe/)**
+**[Play it live](https://manavsolanki344-gif.github.io/tic-tac-toe-with-ai-opponent/)**
 
 <!-- Add a screenshot: create a `docs/` folder, save `screenshot.png` there, then uncomment:
 ![Gameplay screenshot](docs/screenshot.png)
